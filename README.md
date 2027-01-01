@@ -45,14 +45,14 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=floaritay&show_icons=true&theme=radical&bg_color=0D1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&hide_border=true&include_all_commits=true&count_private=true" width="49%" alt="GitHub commit statistics" />
+<img src="https://github-stats-extended.vercel.app/api?username=floaritay&show_icons=true&theme=radical&bg_color=0D1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&hide_border=true&include_all_commits=true&count_private=true" width="49%" alt="GitHub commit statistics" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=floaritay&theme=radical&background=0D1117&stroke=00d4ff&ring=00d4ff&fire=ffd700&currStreakLabel=00d4ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=555555&hide_border=true" width="49%" alt="GitHub streak statistics" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=floaritay&layout=compact&theme=radical&bg_color=0D1117&title_color=00d4ff&text_color=c9d1d9&hide_border=true&langs_count=8" width="45%" alt="Most used programming languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=floaritay&layout=compact&theme=radical&bg_color=0D1117&title_color=00d4ff&text_color=c9d1d9&hide_border=true&langs_count=8" width="45%" alt="Most used programming languages" />
 
 </div>
 
